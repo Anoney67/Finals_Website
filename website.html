@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal Abril - Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="website_style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="javascript:void(0)" onclick="showPage('home')">Home</a></li>
+        <li><a href="javascript:void(0)" onclick="showPage('about')">About</a></li>
+        <li><a href="javascript:void(0)" onclick="showPage('characters')">Characters</a></li>
+        <li><a href="javascript:void(0)" onclick="showPage('games')">Games</a></li>
+        <li><a href="javascript:void(0)" onclick="showPage('feedback-page')">Feedback</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="page-section">
+    <h1 style="text-align:center">SUPER MARIO</h1>
+    <div class="carousel-container">
+        <div class="carousel-slide" id="heroCarousel">
+            <div class="poster"><img src="Mario homepage" alt="Character 1"></div>
+            <div class="poster"><img src="Mario homepage 2.png" alt="Character 2"></div>
+            <div class="poster"><img src="Mario homepage 3.png" alt="Game 1"></div>
+            <div class="poster"><img src="Mario homepage 4.png" alt="Game 2"></div>
+            <div class="poster"><img src="Mario homepage 5.png" alt="Character 3"></div>
+            <div class="poster"><img src="Mario homepage 6.png" alt="Game 3"></div>
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+    <div class="description-box">
+        <h2><strong>Welcome to the Mushroom Kingdom! 🍄</strong></h2>
+        <div class="desc-content">
+            <p>Step into the world of Super Mario, where adventure awaits around every corner. Whether you're a lifelong fan or a first-time player, this is your ultimate hub for everything related to Mario, Luigi, Peach, and the rest of the gang.</p>
+            <p>From the nostalgic 8-bit classics that started it all to the mind-bending wonders of the latest 3D adventures, we celebrate over four decades of jumping, power-ups, and saving the day.</p>
+            <p> 🍄 Discover the latest game releases and news.</p>
+            <p> 🍄 Explore the vibrant worlds of the Mushroom Kingdom.</p>
+            <p> 🍄 Meet your favorite heroes (and notorious villains).</p>
+        </div>
+    </div>
+    <div class="feedback-preview-box">
+        <h3>COMMUNITY FEEDBACK</h3>
+        <div class="preview-carousel">
+            <div class="preview-card">
+                <p>"I absolutely love the design of this site! The colors remind me exactly of the Mushroom Kingdom. I'd love to see a section for power-ups next!"</p>
+                <span>- Toadette92</span>
+            </div>
+            <div class="preview-card">
+                <p>"Super helpful list of games! I finally decided to pick up Mario Odyssey because of the description here. The pop-up layout is very smooth."</p>
+                <span>- KoopaTroopa_Fan</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="page-section" style="display:none">
+    <h1>ABOUT</h1>
+    <div class="about-container">
+        <div class="about-text-box fade-in">
+            <h2><strong>Welcome to the World of Mario!</strong></h2>
+            <p>Ever wondered what makes the Mushroom Kingdom so magical? You've come to the right place! This website is a dedicated tribute to the legendary Super Mario universe, designed for fans who want to dive deeper into the series that defined gaming.</p>
+            <p>What's Waiting for You:</p>
+            <p> 🍄 The Iconic Cast: Get up close and personal with your favorite characters. From the heroic Mario brothers and Princess Peach to the mischievous Bowser and his Koopa troop, we explore the personalities that make these stories come to life.</p>
+            <p> 🍄 A Library of Adventures: Journey through a massive collection of games. Whether you're looking for the pixel-perfect precision of the original NES classics or the gravity-defying wonders of the latest 3D titles, we've got the highlights covered.</p>
+            <p> 🍄 Fun & Lore: Discover the history, power-ups, and hidden secrets that have kept us jumping for over 40 years.</p>
+            <p>Whether you're here to reminisce about your favorite childhood levels or to see what's new in Mario's world, we're glad you're here. Let's-a-go!</p>
+        </div>
+        <div class="about-carousel">
+            <div class="about-slide" id="aboutTrack">
+                <div class="poster"><img src="Mario about.png"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="characters" class="page-section" style="display:none">
+    <h1>CHARACTERS</h1>
+    <div class="grid-layout">
+        <div class="card" onclick="openPopUp('Mario', 'The face of Nintendo and the most famous plumber in the world. Mario is defined by his bravery, his signature red cap, and his incredible jumping ability.', 'Mario char.png')">
+            <div class="poster"><img src="Mario char.png" alt="Mario"></div>
+            <h3>Mario</h3>
+        </div>
+        <div class="card" onclick="openPopUp('Luigi', 'The taller, younger twin brother of Mario. Though he can be timid, his bravery shines through when his friends are in trouble, especially in haunted mansions.', 'Luigi char.png')">
+            <div class="poster"><img src="Luigi char.png" alt="Luigi"></div>
+            <h3>Luigi</h3>
+        </div>
+        <div class="card" onclick="openPopUp('Princess Peach', 'The elegant ruler of the Mushroom Kingdom. She is a skilled diplomat and athlete who often uses her magic and parasol to help her friends.', 'Princess Peach char.png')">
+            <div class="poster"><img src="Princess Peach char.png" alt="Princess Peach"></div>
+            <h3>Princess Peach</h3>
+        </div>
+        <div class="card" onclick="openPopUp('Bowser', 'The King of the Koopas and Mario\'s ultimate rival. Beneath his fire-breathing exterior and spiked shell is a leader who cares deeply for his minions.', 'Bowser char.png')">
+            <div class="poster"><img src="Bowser char.png" alt="Bowser"></div>
+            <h3>Bowser</h3>
+        </div>
+        <div class="card" onclick="openPopUp('Yoshi', 'A brave and friendly dinosaur from Yoshi\'s Island. He uses his long tongue to eat enemies and can turn them into eggs to throw as projectiles.', 'Yoshi char.png')">
+            <div class="poster"><img src="Yoshi char.png" alt="Yoshi"></div>
+            <h3>Yoshi</h3>
+        </div>
+        <div class="card" onclick="openPopUp('Donkey Kong', 'The powerhouse of the jungle. Known for his incredible strength and his signature red tie, he is a formidable ally and a legendary hero.', 'Donkey Kong char.png')">
+            <div class="poster"><img src="Donkey Kong char.png" alt="Donkey Kong"></div>
+            <h3>Donkey Kong</h3>
+        </div>
+    </div>
+    <div class="pop-overlay" id="popOverlay" onclick="closePopUp(event)">
+        <div class="pop-content" onclick="event.stopPropagation()">
+            <div class="pop-left">
+                <h2 id="popTitle"></h2>
+                <p id="popDesc"></p>
+            </div>
+            <div class="pop-right">
+                <img id="popImg" src="" alt="Character Image">
+            </div>
+        </div>
+    </div>
+    <div class="section-feedback">
+        <h3>Character Feedback</h3>
+        <textarea placeholder="Leave feedback..."></textarea>
+    </div>
+</section>
+
+<section id="games" class="page-section" style="display:none">
+    <h1>GAMES</h1>
+    <div class="grid-layout">
+        <div class="card" onclick="openGamePopUp('Super Mario Odyssey', 'A globe-trotting 3D adventure for the Nintendo Switch. This game introduced Cappy, a magical hat that allows Mario to &quot;capture&quot; and control enemies, from Goombas to a giant T-Rex. It is celebrated for its massive, creative worlds and near-perfect movement mechanics.', 'Super Mario Odyssey.png')">
+            <div class="poster"><img src="Super Mario Odyssey.png" alt="Super Mario Odyssey"></div>
+            <h3>Super Mario Odyssey</h3>
+        </div>
+        <div class="card" onclick="openGamePopUp('Super Mario World', 'Often called the greatest 2D platformer ever made. Released for the SNES, it introduced Yoshi and featured a massive interconnected map full of secret exits. Its colorful 16-bit art style and tight controls remain the gold standard for the series.', 'Super Mario World.png')">
+            <div class="poster"><img src="Super Mario World.png" alt="Super Mario World"></div>
+            <h3>Super Mario World</h3>
+        </div>
+        <div class="card" onclick="openGamePopUp('Super Mario Galaxy', 'A cosmic masterpiece that literally turned the series upside down. Set in outer space, Mario travels between small planets with their own gravity physics. With a beautiful orchestral soundtrack and creative level design, it&apos;s one of the highest-rated games of all time.', 'Super Mario Galaxy.png')">
+            <div class="poster"><img src="Super Mario Galaxy.png" alt="Super Mario Galaxy"></div>
+            <h3>Super Mario Galaxy</h3>
+        </div>
+        <div class="card" onclick="openGamePopUp('Super Mario 64', 'The game that revolutionized 3D gaming. It was the first time players could move Mario in a full 3D environment, exploring Peach&apos;s Castle and jumping into magical paintings. It set the blueprint for almost every 3D platformer that followed.', 'Super Mario 64.png')">
+            <div class="poster"><img src="Super Mario 64.png" alt="Super Mario 64"></div>
+            <h3>Super Mario 64</h3>
+        </div>
+        <div class="card" onclick="openGamePopUp('Super Mario Bros. 3', 'The peak of the NES era. It introduced the iconic Tanooki Suit (allowing Mario to fly) and the concept of an overworld map. It was famous for its variety of themed &quot;Kingdoms,&quot; like Giant Land, where everything is twice its normal size.', 'Super Mario Bros. 3.png')">
+            <div class="poster"><img src="Super Mario Bros. 3.png" alt="Super Mario Bros. 3"></div>
+            <h3>Super Mario Bros. 3</h3>
+        </div>
+        <div class="card" onclick="openGamePopUp('Super Mario Bros. Wonder', 'The newest 2D entry that brought &quot;wonder&quot; back to the series. It features Wonder Flowers that change the level in unpredictable ways—making pipes crawl like inchworms or tilting the entire world. It also introduced the hilarious Elephant Mario transformation.', 'Super Mario Bro. Wonder.png')">
+            <div class="poster"><img src="Super Mario Bro. Wonder.png" alt="Super Mario Bros. Wonder"></div>
+            <h3>Super Mario Bros. Wonder</h3>
+        </div>
+    </div>
+    <div id="gamePopOverlay" class="pop-overlay" onclick="closeGamePopUp(event)">
+        <div class="pop-content" onclick="event.stopPropagation()">
+            <div class="pop-left">
+                <h2 id="gamePopTitle">Game Title</h2>
+                <p id="gamePopDesc">Mechanics and details slide in here.</p>
+            </div>
+            <div class="pop-right">
+                <img id="gamePopImg" src="" alt="Game Image">
+            </div>
+        </div>
+    </div>
+    <div class="section-feedback">
+        <h3>Game Feedback</h3>
+        <textarea placeholder="Leave feedback about games..."></textarea>
+    </div>
+</section>
+
+<section id="feedback-page" class="page-section" style="display:none">
+    <h1>FEEDBACK</h1>
+    <div class="feedback-form">
+        <input type="text" placeholder="Name">
+        <textarea placeholder="Your Feedback" rows="4"></textarea>
+        <button type="submit">SUBMIT</button>
+    </div>
+</section>
+
+<footer>
+    <p>Renz Alexandrei Abril - BSIT-2</p>
+</footer>
+
+<script>
+function showPage(pageId) {
+    const sections = document.querySelectorAll('.page-section');
+    sections.forEach(sec => {
+        sec.style.display = 'none';
+    });
+    const target = document.getElementById(pageId);
+    if (target) {
+        target.style.display = 'block';
+    }
+}
+
+let slideIndex = 0;
+const slides = document.querySelectorAll('#heroCarousel .poster');
+const track = document.getElementById('heroCarousel');
+const dotsContainer = document.getElementById('carouselDots');
+
+slides.forEach((_, i) => {
+    const dot = document.createElement('span');
+    dot.classList.add('dot');
+    dot.onclick = () => goToSlide(i);
+    dotsContainer.appendChild(dot);
+});
+
+function updateDots() {
+    const dots = document.querySelectorAll('.dot');
+    dots.forEach((dot, i) => {
+        dot.className = i === slideIndex ? 'dot active-dot' : 'dot';
+    });
+}
+
+function moveSlide(step) {
+    slideIndex = (slideIndex + step + slides.length) % slides.length;
+    track.style.transform = `translateX(-${slideIndex * 100}%)`;
+    updateDots();
+}
+
+function goToSlide(index) {
+    slideIndex = index;
+    track.style.transform = `translateX(-${slideIndex * 100}%)`;
+    updateDots();
+}
+
+updateDots();
+
+function openPopUp(name, desc, img) {
+    const overlay = document.getElementById('popOverlay');
+    document.getElementById('popTitle').innerText = name;
+    document.getElementById('popDesc').innerText = desc;
+    document.getElementById('popImg').src = img;
+    overlay.style.display = 'flex';
+    setTimeout(() => {
+        overlay.classList.add('active');
+    }, 10);
+}
+
+function closePopUp(event) {
+    if (event.target.id === 'popOverlay') {
+        const overlay = document.getElementById('popOverlay');
+        overlay.classList.remove('active');
+        setTimeout(() => {
+            overlay.style.display = 'none';
+        }, 300);
+    }
+}
+
+function openGamePopUp(title, mechanics, img) {
+    const overlay = document.getElementById('gamePopOverlay');
+    document.getElementById('gamePopTitle').innerText = title;
+    document.getElementById('gamePopDesc').innerText = mechanics;
+    document.getElementById('gamePopImg').src = img;
+    overlay.style.display = 'flex';
+    setTimeout(() => {
+        overlay.classList.add('active');
+    }, 10);
+}
+
+function closeGamePopUp(event) {
+    if (event.target.id === 'gamePopOverlay') {
+        const overlay = document.getElementById('gamePopOverlay');
+        overlay.classList.remove('active');
+        setTimeout(() => {
+            overlay.style.display = 'none';
+        }, 300);
+    }
+}
+
+let aboutIndex = 0;
+function moveAboutSlide(step) {
+    const track = document.getElementById('aboutTrack');
+    const slides = document.querySelectorAll('.about-slide .poster');
+    aboutIndex = (aboutIndex + step + slides.length) % slides.length;
+    track.style.transform = `translateX(-${aboutIndex * 100}%)`;
+}
+
+setInterval(() => {
+    moveSlide(1);
+}, 4000);
+
+setInterval(() => {
+    moveAboutSlide(1);
+}, 5000);
+</script>
+
+</body>
+</html>
